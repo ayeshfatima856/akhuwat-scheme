@@ -24,7 +24,7 @@ export const SITE_CONFIG = {
   // ============================================================
   // 📧 CONTACT INFORMATION
   // ============================================================
-  PHONE: '+923083424402 ',
+  PHONE: '+923497428973 ',
   EMAIL: 'info@akhuwatscheme.com',
   ADDRESS: 'Lahore, Punjab, Pakistan',
   WORKING_HOURS: 'Mon - Sat: 9:00 AM - 6:00 PM',
