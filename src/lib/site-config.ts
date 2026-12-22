@@ -55,8 +55,8 @@ export const SITE_CONFIG = {
   // 🔐 ADMIN CREDENTIALS (Default - change karna zaroori hai production mein)
   // ============================================================
   ADMIN: {
-    defaultUsername: 'admin',
-    defaultPassword: 'admin123', // Production mein change karein!
+    defaultUsername: 'ahmad',
+    defaultPassword: 'ahmad123', // Production mein change karein!
   },
 }
 
